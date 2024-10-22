@@ -5,11 +5,20 @@ story mission functions basics
 
 these are the main story missions of the game. this is what will show up on the main mission select screen
 
-story mission structure
+
+
+python object structure:
+
+Story_Missionjumplabel, location, actors, activationdate = None, IsActive = False,author =["None"],contributors= ["None"],tags= ["None"],chapter="one",information = ["title","information about the mission","mt.png"])
+
+jumplabel location and actors are required to be filled out or else the game throws an error
 
 activationdate defaults to None if no info is provided
 author, contributors, tags default to ["None"] if no information is provided (note that this is different than 'None'. ["None"] is a list with a single string that says "None" while 'None' means no value)
 chapter defaults to "one" if no information is provided
+
+information defaults to a list with the 'Title' in list slot [0] 'Body' in list slot [1] and 'Image' in listslot [2]
+(note: 'Image' is currently unused. but in the future may be used as a header image on the mission select screen along with the other information)
 
 
 
