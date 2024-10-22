@@ -5,6 +5,14 @@ story mission functions basics
 
 these are the main story missions of the game. this is what will show up on the main mission select screen
 
+story mission structure
+
+activationdate defaults to None if no info is provided
+author, contributors, tags default to ["None"] if no information is provided (note that this is different than 'None'. ["None"] is a list with a single string that says "None" while 'None' means no value)
+chapter defaults to "one" if no information is provided
+
+
+
 ---
 # variables:
 
