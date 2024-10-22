@@ -1,7 +1,8 @@
 story mission functions basics
 
-"""
-missions
+
+# missions
+
 these are the main story missions of the game. this is what will show up on the main mission select screen
 ---
 variables:
@@ -13,37 +14,37 @@ it is also treated like a unique id by the game.
 ---
 location
 type: string
-this is the location tag that the game will use to determine what mission select area can use this mission
+this is the location tag that the game will use to determine what mission select area can use this mission. 
 ---
 activationdate
 type: integer or 'None'
 the activation date is the date in "calendar.Totaldays" that the mission will activate on. so a value of 7 will mean that after 7 days have passed ingame the mission will activate the next time the "check mission" code fires
 ---
-# metadata
+
 actors
 type: list of objects
 note: not a list os strings, its a list of other variables
-a list of actor objects to be used in sorting and displaying who is present at the start of the mission. used to prevent the same people from appearing in several places at once on the start screen
+a list of actor objects to be used in sorting and displaying who is present at the start of the mission. used to prevent the same people from appearing in several places at once on the mission select screen.
 ---
 IsActive
 type: Boolean
 isactive refers to whether or not the mission will appear in the available mission pool for the mission select screen to show. setting IsActive to True during instantiation will make it available at the beginning of the chapter
 ---
-# metadata
+
 author 
 type: list 
-a list of one or more authors of a mission. used to keep track of credit for writers. also used in sorting
+a list of one or more authors of a mission. used to keep track of credit for writers. also used in sorting.
 ---
-# metadata
+
 contributors
 type: list
 a list of one or more contributors of a mission. used to keep track of credit for people who assist in the creation of assets for a mission. also used in sorting
 ---
-# metadata
+
 tags
 type: list
 tags are used primarily let the game know what content that is found within the mission. also used in sorting.
-in the future will be used by the AI director to mix up the missions so multiple missions with similar premises or themes aren't displayed one after another currently does nothing however
+
 ---
 chapter
 type: string
@@ -54,4 +55,19 @@ type: list
 a list of information containing the missions title and preamble. also contains an as of yet unused image. this information is displayed on the mission select screen when a room is hovered over
 
 ---
+# meta data
+the following is considered metadata by the game and will be used for sorting and selecting missions by the ai director
 
+location
+
+actors
+
+author
+
+contributors
+
+tags
+
+in the future this metadata will be used by the AI director to mix up the missions so multiple missions with similar premises or themes aren't displayed one after another currently. The ai director can also be treated like a filter and allow the end user to filter out any kind of content they do not like
+
+currently does nothing however
