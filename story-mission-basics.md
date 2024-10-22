@@ -1,9 +1,8 @@
-story mission functions basics
+# Mission Basics
 
+# Story Missions
 
-# missions
-
-these are the main story missions of the game. this is what will show up on the main mission select screen
+## these are the main story missions of the game. this is what will show up on the main mission select screen
 
 
 
@@ -23,7 +22,7 @@ information defaults to a list with the 'Title' in list slot [0] 'Body' in list 
 
 
 ---
-# variables:
+### variables:
 
 jumplabel  
 type: string  
@@ -71,18 +70,41 @@ type: list
 a list of information containing the missions title and preamble. also contains an as of yet unused image. this information is displayed on the mission select screen when a room is hovered over  
 
 ---
+# Special Missions
+## special missions a subset of a story mission that is triggered directly by the game either in the morning or at night 
+(note: special missions do not have a actors or location tag)
+
+python object structure:
+---
+Special_Mission(jumplabel, activationtag = "day", activationdate = None, IsActive = False,author =["None"],contributors= ["None"],tags= ["None"],chapter="one")
+
+jumplabel is required to be filled in or else the game throws an error.
+
+activationtag defaults to 'day' if none is provided. activationdate defaults to None if no info is provided author, contributors, tags default to ["None"] if no information is provided (note that this is different than 'None'. ["None"] is a list with a single string that says "None" while 'None' means no value) chapter defaults to "one" if no information is provided
+
+---
+these variables are identical to story missions: jumplabel activationdate IsActive author contributors tags chapter
+
+### variables:
+this variable is unique to special missions:   
+activationtag  
+type:   
+string should be either "day" or "night" chooses what time of the day the mission spawns at  
+
+
 # meta data  
 the following is considered metadata by the game and will be used for sorting and selecting missions by the ai director  
-
-location  
-
-actors  
 
 author  
 
 contributors  
 
 tags  
+
+and also these if the mission is a story mission:  
+location  
+
+actors  
 
 in the future this metadata will be used by the AI director to mix up the missions so multiple missions with similar premises or themes aren't displayed one after another currently. The ai director can also be treated like a filter and allow the end user to filter out any kind of content they do not like  
 
