@@ -46,12 +46,12 @@ checks to see what percentage of those missions are completed and if its higher 
 # flow control functions  
 these functions are meant to be used to control the flow of dialogue during missions.  
 format:  
-`if examplefunctionhere(variables):  `
-    `"new dialogue here"  `
-    `$ functionshere()  `
-`else:  `
-    `"other dialogue here"  `
-    `$ otherfunctionshere()  `
+if examplefunctionhere(variables):  
+    "new dialogue here"  
+    $ functionshere()  
+else:  
+    "other dialogue here"  
+    $ otherfunctionshere()  
 ***
 ### Check_completed_all(*missions)  
 takes in the instances of several other missions and checks to see if they are all completed. if all are completed then it returns true. 
@@ -63,3 +63,6 @@ threshold: float 0 to 100
 missions: mission instances  
 takes in number between 1 and 100 and a list of missions as arguments  
 checks to see what percentage of those missions are completed and if its higher than the threshold. it returns true if the percentage of missions completed is higher than the set threshold  
+
+
+
