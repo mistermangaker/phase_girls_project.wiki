@@ -39,8 +39,19 @@ missions: a single or a list of mission instances to check against
 takes in number between 1 and 100 and a list of missions as arguments  
 checks to see what percentage of those missions are completed and if its higher than the threshold. it activates the mission. used the same as 
 
-
-
+# Specific mission types functions  
+functions specific to certain types of missions  
+## Special
+***
+### Priorityactive()
+immediately adds this mission to the start of the special queue.
+used for special missions that have to be done next in front of other missions
+## Story
+***
+Override_story_information(new_information):
+arguments:
+new_information: a pyhton list of new informantion to override the mission story intormation with  
+used in cases where its needed to override the display information of a mission with new information.  
 ***
 
 # flow control functions  
