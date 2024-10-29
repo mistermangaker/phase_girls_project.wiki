@@ -48,7 +48,7 @@ immediately adds this mission to the start of the special queue.
 used for special missions that have to be done next in front of other missions
 ## Story
 ***
-Override_story_information(new_information):
+### Override_story_information(new_information):
 arguments:
 new_information: a pyhton list of new informantion to override the mission story intormation with  
 used in cases where its needed to override the display information of a mission with new information.  
