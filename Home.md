@@ -1,4 +1,4 @@
-Welcome to the phase_girls_project wiki!
+Welcome to the wiki of The Phase Connect Streamerhouse!
 this is a reference guide to functions and code that the framework will be using
 
 code documentation here:  
