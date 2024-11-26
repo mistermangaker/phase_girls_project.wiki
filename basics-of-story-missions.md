@@ -1,8 +1,7 @@
 # Mission Basics
 
 # Story Missions
-
-## these are the main story missions of the game. this is what will show up on the main mission select screen
+Story missions are a class of mission that is presented to the player during the "midday" section. they contain location, actor information, and preamble information. This is the most common form of mission. below are the individual variables and what they do in specific
 
 
 
@@ -70,8 +69,8 @@ type: list
 a list of information containing the missions title and preamble. also contains an as of yet unused image. this information is displayed on the mission select screen when a room is hovered over  
 
 ---
-# Special Missions
-## special missions a subset of a story mission that is triggered directly by the game either in the morning or at night 
+# Special Missions  
+special missions a subset of a story mission that is triggered directly by the game either in the morning or at night 
 (note: special missions do not have a actors or location tag)
 
 python object structure:
