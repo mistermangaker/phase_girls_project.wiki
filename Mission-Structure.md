@@ -1,5 +1,3 @@
-# Mission Basics
-
 # Story Missions
 Story missions are a class of mission that is presented to the player during the "midday" section. they contain location, actor information, and preamble information. This is the most common form of mission. below are the individual variables and what they do in specific
 
