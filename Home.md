@@ -1,7 +1,7 @@
 Welcome to the phase_girls_project wiki!
 this is a reference guide to functions and code that the framework will be using
 
-code documentation here:
-[Mission structure](https://github.com/mistermangaker/phase_girls_project/wiki/Mission-Structure)
-[Functions and commands](https://github.com/mistermangaker/phase_girls_project/wiki/Mission-Functions-And-Commands)
+code documentation here:  
+[Mission structure](https://github.com/mistermangaker/phase_girls_project/wiki/Mission-Structure)  
+[Functions and commands](https://github.com/mistermangaker/phase_girls_project/wiki/Mission-Functions-And-Commands)  
 
